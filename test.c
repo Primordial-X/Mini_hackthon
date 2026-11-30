@@ -28,7 +28,7 @@ int main()
 
     // Student details
     printf("Enter Student Name: ");
-    gets(s.name);
+    fgets(s.name, 19, stdin);
 
     printf("Enter SAP ID: ");
     scanf("%ld", &s.sap_id);
